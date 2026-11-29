@@ -289,8 +289,11 @@ Examples of UMLS SABs include SNOMED_CT and UBERON.
 For sources outside of UMLS (such as ontologies), UBKG uses published acronyms when possible–e.g., PATO, UBERON.
 
 ## Seed source
-The [source](#source) used to build the initial [JKG JSON](#jkg-json) file of a JKG distribution.
-The [UMLS](#umls) is the seed source of a [UBKG-JKG](/ubkg-jkg) version of a UBKG instance.
+The set of [sources](#source) used to build the initial set of [import files](#import-files) of a UBKG distribution.
+
+The [UMLS](#umls) is the default seed source of a UBKG-CSV distribution. 
+
+The JKG is a generic implementation that can start with seed sources other than the UMLS. The UMLS is the seed source of a UBKG-JKG distribution.
 
 ## Semantic Type
 A concept category defined in the [UMLS Semantic Network](https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/index.html).
