@@ -46,7 +46,7 @@ The form of import file is based on the [version](/about/versions) of the UBKG S
 * UBKG-JKG uses a [JKG JSON](/about/glossary/#jkg-json) file.
 
 ## Distribution workflow
-Once import files are complete, a deployment workflow is used to build a [UBKG distribution](./glossary/#ubkg-distribution)--a Zip archive 
+Once import files are complete, a [distribution workflow](/about/distribution) is used to build a [UBKG distribution](/about/glossary/#ubkg-distribution)--a Zip archive 
 containing a set of files that can build a local Docker container hosting an instance of neo4j populated with a UBKG database.
 
 After being generated, a UBKG distribution can be uploaded to the [UBKG Download site](https://ubkg-downloads.xconsortia.org/). 
@@ -60,12 +60,12 @@ query the UBKG.
 ## neo4j browser
 By default, the neo4j browser (Bolt) can be used to query the UBKG database.
 
-## APIs
-Flask-based REST APIs are available, offering endpoints that return information about the UBKG.
-* The **ubkg-api** works with a UBKG in UBKG-CSV format.
-* The **jkg-api** works with a UBKG in UBKG-JKG format.
+## API
+
+A Flask-based REST API offers endpoints that return information about the UBKG.
+* The [ubkg-api](/ubkg-csv/api) works with an instance of UBKG in UBKG-CSV format.
 
 ## Guesdt
-Guesdt (Graphing UMLS Enables Search In Dynamic Trees) is a web application that includes a front-end to a UBKG API.
+[Guesdt](https://github.com/x-atlas-consortia/Guesdt) (Graphing UMLS Enables Search In Dynamic Trees) is a web application that includes a front-end to the UBKG API.
 
 

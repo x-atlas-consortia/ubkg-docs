@@ -3,7 +3,7 @@ layout: default
 ---
 # Unified Biomedical Knowledge Graph (UBKG) 
 <br>
-# Using an Existing Instance of UBKG
+# Downloading and deploying an existing instance of UBKG
 ---
 
 Instances of different [contexts](/about/contexts) of the UBKG are available for download and deployment.
