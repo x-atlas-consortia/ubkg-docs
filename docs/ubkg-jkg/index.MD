@@ -86,3 +86,8 @@ The general explanation of UBKG distribution workflows can be found [here](/abou
 ## [Build workflow](https://github.com/x-atlas-consortia/jkg-neo4j/blob/main/docs/BUILD_INSTRUCTIONS.md)
 ## [Deployment workflow](https://github.com/x-atlas-consortia/jkg-neo4j/blob/main/docs/DEPLOYMENT_INSTRUCTIONS.md)
 
+<br>
+
+# [Sample Cypher queries](https://github.com/x-atlas-consortia/ubkg-jkg-generation/blob/main/docs/Example%20Cypher%20queries.md)
+---
+
