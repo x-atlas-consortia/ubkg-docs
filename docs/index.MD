@@ -28,7 +28,7 @@ Goals of the UBKG include:
 
 ## [Getting Started](/start)
 The  **Getting Started** tab provides instructions for 
-* downloading and deploying a distribution of UBKG
+* downloading and deploying a distribution of UBKG--the most common use case
 * building an instance of UBKG
 
 ## [About](/about)

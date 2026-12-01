@@ -79,6 +79,10 @@ the single concept that _will_ have a code link with the node's code.
 The intent of the assigned algorithm is to mitigate the risk of Cartesian duplication in Cypher queries that link codes to concepts.
 
 The result of the assignment algorithm differs based on the version of the UBKG system.
+
+**Concept assignment is the primary difference between the UBKG-CSV and UBKG-JKG data models. It directly affects how to structure Cypher queries.**
+
+
 ### UBKG-CSV
 In a UBKG-CSV instance, the assigned concept is identified in the [concept subgraph](/about/glossary/#concept-subgraph).
 Term nodes that link to a Code node have a _CUI_ property that identifies the assigned concept.

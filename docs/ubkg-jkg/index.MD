@@ -60,6 +60,15 @@ In the **UBKG-CSV** data model, the set of codes, terms, definitions, and semant
 comprise a concept subgraph. Concept subgraphs in the UBKG-JKG are much simpler, because many of the elements that were represented as
 independent nodes in UBKG-CSV are properties in UBKG-JKG.
 
+### Concept assignment
+A significant difference between the UBKG-JKG data model and that of the UBKG-CSV involves the assignment of concepts to codes.
+In UBKG-CSV, a Code node is linked to all possible Concept nodes; however, the CODE link to assigned concept for a code has a CUI property that matches the identifer of the concept.
+In UBKG-JKG, only [the assigned concept](https://github.com/x-atlas-consortia/json-knowledge-graph#concept-term-code) is linked to a Term node via the codeid property.
+
+
+<img src="https://github.com/x-atlas-consortia/json-knowledge-graph/raw/main/img.png" alt="JKG assignment model">
+
+
 ### Attributes
 Both the UBKG-CSV and UBKG-JKG data models recognize properties of edges and nodes related to evidence class.
 However, the UBKG-JKG structures these properties as an [attribute](https://github.com/x-atlas-consortia/ubkg-jkg-generation/blob/main/docs/Optional%20relationship%20attributes.md).
