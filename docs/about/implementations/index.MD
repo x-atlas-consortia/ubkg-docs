@@ -20,7 +20,7 @@ Distributions are available from the [UBKG Download site](https://ubkg-downloads
 **Petagraph** was a collaboration between the [University of Pittsburgh Department of Biomedical Informatics](https://www.dbmi.pitt.edu/) and the 
 [Children's Hospital of Philadelphia's Department of Biomedical and Health Informatics](https://www.research.chop.edu/).
 
-## Architecture
+## Version
 [UBKG-CSV](/ubkg-csv)
 
 ## [Publication](https://pubmed.ncbi.nlm.nih.gov/39695169/)
@@ -29,7 +29,7 @@ Distributions are available from the [UBKG Download site](https://ubkg-downloads
 ---
 **Data Distillery** is the product of the [CFDE Data Distillery Partnership](https://github.com/nih-cfde/data-distillery).
 
-## Architecture
+## Versions
 * prior to 2027: [UBKG-CSV](/ubkg-csv)
 * from 2027: [UBKG-JKG](/ubkg-jkg)
   
@@ -43,7 +43,7 @@ Distributions are available from the [UBKG Download site](https://ubkg-downloads
 The HuBMAP/SenNet ontology graph (HMSN) supports applications of 
 the [HuBMAP](https://hubmapconsortium.org/) and [SenNet](https://sennetconsortium.org/) consortia.
 
-## Architecture: 
+## Version 
 [UBKG-CSV](/ubkg-csv)
 
 ## Context

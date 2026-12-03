@@ -9,23 +9,23 @@
       "class": "h2"
     },
     {
-      "name": "About",
-      "href": "/about",
-      "class": "h6"
-    },
-    {
       "name": "Getting Started",
       "href": "/start",
       "class": "h6"
     },
     {
-      "name": "UBKG-CSV",
-      "href": "/ubkg-csv",
+      "name": "About",
+      "href": "/about",
       "class": "h6"
     },
     {
-      "name": "UBKG-JKG",
+      "name": "UBKG-JKG (current)",
       "href": "/ubkg-jkg",
+      "class": "h6"
+    },
+    {
+      "name": "UBKG-CSV (original)",
+      "href": "/ubkg-csv",
       "class": "h6"
     }
   ]

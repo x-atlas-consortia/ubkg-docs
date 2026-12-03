@@ -14,8 +14,11 @@ Two models are relevant to the UBKG:
 <br>
 <br>
 # Operational Model
-The operational model of the UBKG is independent of the knowledge graph database platform.
+The operational model of the UBKG is 
+* independent of the knowledge graph database platform
+* common to both versions of the UBKG system
 
+<br>
 
 ## Entities
 ---
@@ -105,8 +108,8 @@ Neo4j is the platform of the reference implementations of UBKG.
 The data model uses neo4j elements to represent the entities, relationships, and properties
 of the operational model.
 
-## UBKG architecture
-The UBKG data model depends on the version of UBKG architecture. 
+## UBKG version differences
+The UBKG data model depends on the version of the UBKG system. 
 Because of the significant differences between the two architectures, discussions of 
 data models are in the documentation dedicated to architecture.
 * [UBKG-CSV](../../ubkg-csv#data_model)

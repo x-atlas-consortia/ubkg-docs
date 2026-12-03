@@ -16,6 +16,10 @@ System components have one of two roles:
 
 Most of the components of the UBKG system are builder components.
 
+## Version differences
+The components of the UBKG system are common to the UBKG-CSV and the UBKG-JKG versions of UBKG.
+The actual implementation of components differ between versions.
+
 # System Diagram
 <img src="../../images/ubkg_system.png" alt="UBKG System">
 

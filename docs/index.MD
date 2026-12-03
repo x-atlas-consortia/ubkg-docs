@@ -15,23 +15,43 @@ An instance of UBKG combines information from vocabularies managed by the
 **Unified Medical Language System** ([UMLS](https://www.nlm.nih.gov/research/umls/index.html)) 
 with sets of assertions from other [sources](/about/glossary/#source).
 
+## Goals of the UBKG
 Goals of the UBKG include:
 * to extend the [UMLS operational model](/about/models/#operational_model) to non-UMLS data
 * to identify [equivalence](/about/glossary#equivalence-synonymy) between different biomedical sources for shared concepts 
 * to aid in the identification of connections that may exist between different sets of assertions
+
 <br>
 <br>
 <br>
 
-# Tabs
+# Versions of the UBKG
 ---
 
-## [Getting Started](/start)
+## [UBKG-JKG (current version)](/ubkg-jkg)
+
+The **UBKG-JKG** version of the [UBKG system](../about/system) is the
+version deployed in implementations of UBKG starting in 2027.
+
+**All implementations of the UBKG from 2027 will be in UBKG-JKG format.**
+
+## [UBKG-CSV (original version)](/ubkg-csv) 
+
+The **UBKG-CSV** version of the [UBKG system](../about/system) was the **original** 
+version used in [implementations](../about/implementations) of the UBKG that were released **before 2027**, 
+such as the [CFDE Data Distillery](/about/implementations)
+and Petagraph. 
+
+**No implementations of the UBKG after 2026 will be released in UBKG-CSV format.**
+
+# [Getting Started](/start)
+---
 The  **Getting Started** tab provides instructions for 
 * downloading and deploying a distribution of UBKG--the most common use case
 * building an instance of UBKG
 
-## [About](/about)
+# [About](/about)
+---
 The **About** tab links to pages that provide details on the UBKG, including:
 * the [UBKG System](/about/system) of components 
 * the [versions](/about/versions) of the UBKG System
@@ -45,7 +65,7 @@ The **About** tab links to pages that provide details on the UBKG, including:
 * [Licensing](/about/licensing)
 
 
-## [UBKG-CSV](/ubkg-csv), [UBKG-JKG](/ubkg-jkg)
-These tabs provide information specific to each [version](/about/versions) of the [UBKG System](/about/system).
+
+
 
 
