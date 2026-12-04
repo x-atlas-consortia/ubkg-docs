@@ -6,6 +6,8 @@ layout: default
 # Introduction
 ---
 
+**This is the original version of the UBKG documentation site.**
+
 The **Unified Biomedical Knowledge Graph (UBKG)** is a  [knowledge graph](https://en.wikipedia.org/wiki/Knowledge_graph) infrastructure that represents a set of interrelated concepts from biomedical ontologies and vocabularies. 
 
 The UBKG infrastructure involves...
@@ -25,29 +27,29 @@ An important goal of the UBKG is to establish connections _between_ sets of asse
 For example, if information on the relationships between _proteins_ and _genes_ described in one set of assertions can be connected to information on the relationships between _genes_ and _diseases_ described in another set of assertions, it may be possible to identify previously unknown relationships between _proteins_ and _diseases_.
 
 # Documentation contents
-## Basics
+## [Basics](/v1/basics)
 Describes high-level characteristics of the UBKG and establishes a basic lexicon of terms used in the documentation.
 
-## Model
+## [Model](/v1/datamodel)
 Describes the underlying data model of the UBKG.
 
-## API
+## [API](/v1/api)
 Describes endpoints of the UBKG API.
 
-## Contexts
+## [Contexts](/v1/contexts)
 Describes the data sources used to generate instances of the UBKG.
 
-## Version
+## [Version](/v1/version)
 Describes the UBKG's source versioning methodology.
 
-## Downloads
+## [Downloads](/v1/downloads)
 Describes the various forms of distributions available from the 
 [UBKG Downloads](https://ubkg-downloads.xconsortia.org/) site, including:
  - the Docker turn-key distribution of UBKG
  - archives of ontology CSV files
  - the Petagraph data dump
 
-## Guesdt
+## [Guesdt](/v1/guesdt)
 Describes the **Guesdt** (*Graphing UMLS Enables Search In Dynamic Trees*) application, used to represent the UBKG in a tree view.
 
 # Documentation paths
@@ -84,7 +86,7 @@ Examples of SABs include:
 The content of an instance of the UBKG depends directly on the assertion information that is imported into the instance of the ontology knowledge graph database.
 The **source context** (or just **context**) for an instance of the UBKG describes a collection of sets of assertions, each of which is identified by SAB.
 
-The [Contexts](/contexts) page describes of a number of UBKG contexts.
+The [Contexts](/v1/contexts) page describes of a number of UBKG contexts.
 
 ## UBKG Source framework
 The **UBKG source framework** is a combination of manual and automated processes that obtain the base set of nodes (entities) and edges (relationships) that comprise the UMLS CSVs.

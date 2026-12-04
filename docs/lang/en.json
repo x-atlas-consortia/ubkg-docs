@@ -19,13 +19,18 @@
       "class": "h6"
     },
     {
-      "name": "UBKG-JKG (current)",
+      "name": "UBKG-JKG",
       "href": "/ubkg-jkg",
       "class": "h6"
     },
     {
-      "name": "UBKG-CSV (original)",
+      "name": "UBKG-CSV",
       "href": "/ubkg-csv",
+      "class": "h6"
+    },
+    {
+      "name": "v1",
+      "href": "/v1",
       "class": "h6"
     }
   ]
