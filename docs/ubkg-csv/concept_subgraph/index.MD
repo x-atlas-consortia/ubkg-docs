@@ -1,90 +1,28 @@
 ---
 layout: default
 ---
+# Unified Biomedical Knowledge Graph (UBKG)
+# UBKG-CSV Concept Subgraph Model
 
-# Unified Biomedical Knowledge Graph (UBKG) 
-# Data Model
 ---
-# Purpose of the UBKG
-A **Unified Biomedical Knowledge Graph** (UBKG) is a neo4j knowledge 
-graph database that combines information from the vocabularies managed by the 
-Unified Medical Language System ([UMLS](https://www.nlm.nih.gov/research/umls/index.html)) 
-with information from other *data sources*. 
 
-Information from the UMLS includes:
-+ A concept model similar to that of the [Metathesaurus](https://www.ncbi.nlm.nih.gov/books/NBK9684/)
-+ Semantic types from the [Semantic Network](https://www.ncbi.nlm.nih.gov/books/NBK9679/)
+In the UBKG [operational model](../../about/models/#operational-model), an idea in the UBKG can be considered on 
+two levels of knowledge:
++ _generally_ in terms of a [concept](../../about/glossary/#concept) (e.g., _cell_)
++ _specifically_ in terms of how the idea is encoded in a particular [source](../../about/glossary/#source) (e.g., code **4421005** in the SNOMEDCT_US vocabulary, which is part of the UMLS content)
 
-Examples of data sources that are not in the UMLS include:
-+ ontology files available from registries such as [OBO Foundry](https://obofoundry.org/
-) and [NCBO BioPortal](https://bioportal.bioontology.org/)
-+ ontology files available from GitHub repositories
-+ exports from public data sources, such as [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/), [UniProt](https://www.uniprot.org/), and [GENCODE](https://www.gencodegenes.org/)
-+ custom data sources
+The UBKG supports both levels of knowledge by representing each concept with a _concept subgraph_ that associates the concept with 
+the [equivalent](../../about/glossary#equivalence-synonymy) [encodings](../../about/glossary/#encoding) of different data sources.
 
-The purpose of the UBKG is to organize and to consolidate the _assertions_ that data sources state for biomedical concepts. 
-
-An assertion is a statement of a relationship between two concepts. Examples of assertions include:
-+ A cell is a type of another cell.
-+ A cell of a certain type is part of a particular organ.
-+ A gene is associated with a particular phenotype.
-
-# Concepts and synonymy
-Like the UMLS Metathesaurus, the UBKG is structured around _[concepts](https://www.ncbi.nlm.nih.gov/books/NBK9684/#ch02.sec2.3)_. 
-A concept is a discrete codification of an idea–e.g., the idea of a _cell_. 
-
-In general, an idea will be represented in more than one data source using codes: for example, the idea of cell is associated with code **4421005** in SNOMEDCT_US and **C12508** in NCI. 
-
-The UBKG establishes _synonymy_ between data sources in the representation of concepts. 
-If the code for an entity in one data source can be considered to encode the same entity as a code 
-in another data source, then the codes in the different data sources are synonyms. 
-Assertions involving the codes that are synonyms can be considered as assertions involving their shared concept. Assertions can thus be consolidated across data sources.
-
-The UBKG extends the UMLS Metathesaurus’s synonymy architecture 
-by integrating information from sources outside the UMLS.
-
-## Example
-Two data sources assert relationships about cats. 
-One source uses the code **cat** to represent the concept _cat_; the other data source uses the code **feline**. 
-
-The data sources assert relationships between their respective codes and other codes.
-
-<img src="../images/ubkg-csv/datamodel_0.png" alt="Relationships in different sources">
-
-Because **cat** and **feline** can be considered code synonyms for the concept _cat_, 
-it is possible to consolidate assertions from the two sources using concepts instead of codes. 
-(The **animal** and **mouse** codes are also associated with concepts; however, these codes are not 
-synonyms for a shared concept, and so have separate concept associations.)
-
-The assertions of the two data sources can be consolidated at the concept level. 
-
-+ Before the introduction of concepts, there were two _unconnected_ assertions at the **code** level:
-  + **cat** **_isa_** _animal_
-  + **feline** **_chases_** _mouse_
-
-+ After the introduction of concepts and synonymy, there are now two _connected_
-assertions at the **concept** level:
-  + _cat_ **_isa_** _animal_ 
-  + _cat_ **_chases_** _mouse_
-
-Because of synonymy, either of the codes **cat** or **feline** can be used as the subject for an assertion. 
-The assertion is actually between the associated concepts.
-
-<img src="../images/ubkg-csv/datamodel_1.png" alt="Relationships in different sources">
-
-# The concept subgraph
-An idea in the UBKG can be considered on two levels of knowledge:
-+ _generally_ in terms of a concept (e.g., _cell_)
-+ _specifically_ in terms of how the idea is encoded in a particular data source (e.g., code **4421005** in the SNOMEDCT_US vocabulary, which is part of the UMLS content)
-
-The UBKG supports both levels of knowledge by representing each concept with a **concept subgraph** that associates the concept with the synonymous encodings of different data sources.
-In other words, a concept subgraph represents both a concept and all the ways that the concept can be represented in the UBKG.
+A concept subgraph thus represents both a concept and all the ways that the concept can be represented in the UBKG.
+Because the UBKG-CSV represents some properties of concepts and codes as nodes, a concept subgraph
+will include "property nodes".
 
 The following image illustrates the general form of a concept subgraph. 
-In general, a concept will be encoded in multiple data sources; however, the image illustrates the encoding of a 
+The image illustrates the encoding of a 
 concept in a single data source for clarity.
 
-<img src="../images/ubkg-csv/concept_subgraph.png" alt="Relationships in different sources">
+<img src="../../images/ubkg-csv/concept_subgraph.png" alt="Relationships in different sources">
 
 A concept subgraph features both nodes and edges (relationships).
 
@@ -103,7 +41,7 @@ code **4421005** to represent the concept of _cell_;
 the associated concept has CUI **C007634**. 
 
 Each Code node has the following properties:
-+ **SAB** - an identifier for the data source, such as a vocabulary, ontology, or custom source. The acronym SAB is borrowed from the UMLS, and stands for Source ABbreviation. The UMLS defines SABs for the data sources that it contains; the UBKG defines custom SABs for non-UMLS data sources.
++ **SAB** - an identifier for the data source, such as a vocabulary, ontology, or custom source. The acronym SAB is borrowed from the UMLS _Source ABbreviation_. The UMLS defines SABs for the data sources that it contains; the UBKG defines custom SABs for non-UMLS data sources.
 + **CODE** - the code in the data source
 + **CodeId** - the combination of SAB and CODE, formatted as SAB:CODE.
 
@@ -112,7 +50,7 @@ A **Term** node represents a term that can be associated with either a code or c
 Both Code nodes and Concept nodes can have multiple terms associated with them–-
 e.g., preferred terms, synonyms, etc.
 
-(_Term_ synonymy is different from the _code_ synonymy for concepts discussed previously.)
+(_Term_ synonymy is different from the _code_ synonymy, or equivalence.)
 
 The only property of a Term node is **name**.
 
@@ -128,7 +66,7 @@ The Definition node has three properties:
 
 ## Semantic node
 Concepts from the UMLS are associated with Semantic nodes. 
-Semantic nodes are translations of the Semantic Network types for concepts.
+Semantic nodes are translations of the [Semantic Network](https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/index.html) types for concepts.
 
 The Semantic node has three properties:
 + **STN**: the “tree number” identifying the semantic type in the Semantic Network’s [isa hierarchy](https://uts.nlm.nih.gov/uts/umls/semantic-network/root)
@@ -229,15 +167,7 @@ which defines a large number of bidirectional pairs of assertion predicates.
 In a previous example, the concept of _cat_ was the subject of two assertions–**_isa_** and **_chases_**. 
 The UBKG might represent the bidirectional sets of assertions as follows:
 
-<img src="../images/ubkg-csv/bidirectional_assertions.png" alt="Relationships in different sources">
-
-# Properties in the UBKG
-Discussions of graph databases often distinguish between 
-+ _knowledge graphs_, in which all information is represented as assertions (relationships) between pairs of entities (nodes)
-+ _property graphs_, in which information can also be represented as properties on nodes and edges
-
-The UBKG data model combines elements of a knowledge graph with those of a property graph. 
-The UBKG is essentially a knowledge graph with a small, constrained set of properties.
+<img src="../../images/ubkg-csv/bidirectional_assertions.png" alt="Relationships in different sources">
 
 ## Concept subgraph properties
 The majority of the properties in the UBKG support concept subgraphs. These node and edge

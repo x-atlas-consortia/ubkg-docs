@@ -4,43 +4,33 @@
   "breadcrumbRoot": "Home",
   "menu": [
     {
-      "name": "UBKG",
+      "name": "Home",
       "href": "/",
       "class": "h2"
     },
     {
-      "name": "Basics",
-      "href": "/basics",
+      "name": "Getting Started",
+      "href": "/start",
       "class": "h6"
     },
     {
-      "name": "Model",
-      "href": "/datamodel",
+      "name": "About",
+      "href": "/about",
       "class": "h6"
     },
     {
-      "name": "API",
-      "href": "/api",
+      "name": "UBKG-JKG",
+      "href": "/ubkg-jkg",
       "class": "h6"
     },
     {
-      "name": "Contexts",
-      "href": "/contexts",
+      "name": "UBKG-CSV",
+      "href": "/ubkg-csv",
       "class": "h6"
     },
     {
-      "name": "Version",
-      "href": "/version",
-      "class": "h6"
-    },
-    {
-      "name": "Downloads",
-      "href": "/downloads",
-      "class": "h6"
-    },
-    {
-      "name": "Guesdt",
-      "href": "/guesdt",
+      "name": "v1",
+      "href": "/v1",
       "class": "h6"
     }
   ]
